@@ -1,0 +1,857 @@
+msgid ""
+msgstr "Project-Id-Version: NettNær Language 0.8.21\nContent-Type: text/plain; charset=UTF-8\nLanguage: nb_NO\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%1$d drafts for %2$s → %3$s, across all result pages."
+msgstr "%1$d utkast for %2$s → %3$s, på tvers av alle listesider."
+
+msgid "%1$d missing texts · %2$d source characters"
+msgstr "%1$d manglende tekster · %2$d tegn i originalen"
+
+msgid "%1$d of %2$d texts approved."
+msgstr "%1$d av %2$d tekster godkjent."
+
+msgid "%1$d queued · %2$d waiting for allowance · %3$d need attention"
+msgstr "%1$d i kø · %2$d venter på kvote · %3$d må følges opp"
+
+msgid "%1$s available · %2$s being processed. Unused extra characters do not expire."
+msgstr "%1$s ledig · %2$s under behandling. Ubrukte ekstrategn utløper ikke."
+
+msgid "%1$s used + %2$s reserved / %3$s characters shared across the subscription."
+msgstr "%1$s brukt + %2$s reservert / %3$s tegn, delt mellom alle nettstedene i abonnementet."
+
+msgid "%1$s used + %2$s reserved out of %3$s characters."
+msgstr "%1$s brukt + %2$s reservert av %3$s tegn."
+
+msgid "%d saved draft text segments are waiting for review."
+msgstr "%d lagrede tekstutkast venter på gjennomgang."
+
+msgid "(opens in a new tab)"
+msgstr "(åpnes i ny fane)"
+
+msgid "80% or more of the allowance is used or reserved. New translations pause when the allowance is insufficient. Existing translations remain visible."
+msgstr "80 % eller mer av kvoten er brukt eller reservert. Nye oversettelser pauses når kvoten ikke er tilstrekkelig. Eksisterende oversettelser vises fortsatt."
+
+msgid "A connection is already saved. You do not need a new code for an ordinary update."
+msgstr "En tilkobling er allerede lagret. Du trenger ikke en ny kode ved en vanlig oppdatering."
+
+msgid "A new service address requires a new connection code or a new token. The saved connection has not been changed."
+msgstr "En ny tjenesteadresse krever en ny tilkoblingskode eller nøkkel. Den lagrede tilkoblingen er ikke endret."
+
+msgid "A paid NettNær subscription is required for new machine translations. Disconnecting here stops new requests from this site and removes its saved token; it does not cancel billing or delete local translations. Already submitted server jobs may finish."
+msgstr "Nye maskinoversettelser krever et betalt NettNær-abonnement. Frakobling her stopper nye forespørsler fra nettstedet og fjerner den lagrede tilkoblingsnøkkelen. Det avslutter ikke fakturering eller sletter lokale oversettelser. Allerede innsendte serverjobber kan bli fullført."
+
+msgid "A paid subscription is required for new machine translations. Saved translations and manual editing remain available without an active subscription."
+msgstr "Et betalt abonnement kreves for nye maskinoversettelser. Lagrede oversettelser og manuell redigering er tilgjengelige uten et aktivt abonnement."
+
+msgid "A text is too long. Split or translate it manually."
+msgstr "En tekst er for lang. Del opp teksten eller oversett den manuelt."
+
+msgid "A text is too long. Split the text or translate it manually."
+msgstr "En tekst er for lang. Del opp teksten eller oversett den manuelt."
+
+msgid "A title and translated content are required for approval."
+msgstr "Tittel og oversatt innhold må fylles ut før godkjenning."
+
+msgid "A translation job needs attention. Other pages will continue."
+msgstr "En oversettelsesjobb må kontrolleres. Andre sider fortsetter."
+
+msgid "About NettNær Language"
+msgstr "Om NettNær Language"
+
+msgid "Access denied"
+msgstr "Ingen tilgang"
+
+msgid "Access denied."
+msgstr "Tilgang nektet."
+
+msgid "Actions"
+msgstr "Handlinger"
+
+msgid "Advanced settings and export"
+msgstr "Avanserte innstillinger og eksport"
+
+msgid "All local job data (keep translations; disconnect)"
+msgstr "Alle lokale jobbdata (behold oversettelser; koble fra)"
+
+msgid "All local translations and job data (disconnect)"
+msgstr "Alle lokale oversettelser og jobbdata (koble fra)"
+
+msgid "All sections"
+msgstr "Alle seksjoner"
+
+msgid "Alphabetical"
+msgstr "Alfabetisk"
+
+msgid "Another editor changed this text. Reload before saving."
+msgstr "En annen redaktør har endret teksten. Last inn på nytt før du lagrer."
+
+msgid "Another editor locked this translation."
+msgstr "En annen redaktør har låst oversettelsen."
+
+msgid "Another translation operation is running. Try again shortly."
+msgstr "En annen oversettelsesoperasjon kjører. Prøv igjen om litt."
+
+msgid "Approve and lock this text"
+msgstr "Godkjenn og lås denne teksten"
+
+msgid "Approve and publish all drafts"
+msgstr "Godkjenn og publiser alle utkast"
+
+msgid "Approve these drafts"
+msgstr "Godkjenn disse utkastene"
+
+msgid "Approve this connection as an administrator."
+msgstr "Godkjenn tilkoblingen som administrator."
+
+msgid "At least 80% is used or reserved."
+msgstr "Minst 80 % er brukt eller reservert."
+
+msgid "Automatic page scan failed; it will retry."
+msgstr "Automatisk innlesing feilet. Tjenesten forsøker igjen."
+
+msgid "Automatic translation"
+msgstr "Automatisk oversettelse"
+
+msgid "Automatic translation and automatic publication are separate choices."
+msgstr "Automatisk oversettelse og automatisk publisering er to separate valg."
+
+msgid "Automatic translation and publication"
+msgstr "Automatisk oversettelse og publisering"
+
+msgid "Automatic translation is disabled. Enable it if this job should continue."
+msgstr "Automatisk oversettelse er slått av. Slå den på hvis jobben skal fortsette."
+
+msgid "Automatically translate public pages"
+msgstr "Oversett offentlige sider automatisk"
+
+msgid "Available: %1$s characters. Renews: %2$s."
+msgstr "Tilgjengelig: %1$s tegn. Fornyes: %2$s."
+
+msgid "Below content"
+msgstr "Under innholdet"
+
+msgid "Buy extra characters"
+msgstr "Kjøp ekstra tegn"
+
+msgid "Can I correct the wording?"
+msgstr "Kan jeg rette teksten selv?"
+
+msgid "Cancelled"
+msgstr "Avbrutt"
+
+msgid "Cause and next step"
+msgstr "Årsak og neste steg"
+
+msgid "Change settings"
+msgstr "Endre innstillinger"
+
+msgid "Check connection and available languages"
+msgstr "Kontroller tilkobling og tilgjengelige språk"
+
+msgid "Check details"
+msgstr "Kontroller detaljer"
+
+msgid "Check details only retrieves status. It does not start another translation."
+msgstr "«Kontroller detaljer» henter bare status. Det starter ikke en ny oversettelse."
+
+msgid "Check status"
+msgstr "Kontroller status"
+
+msgid "Check the connection code and secure service address."
+msgstr "Kontroller tilkoblingskoden og den sikre tjenesteadressen."
+
+msgid "Checked: "
+msgstr "Kontrollert: "
+
+msgid "Choose a public page and an enabled target language."
+msgstr "Velg en offentlig side og et aktivert målspråk."
+
+msgid "Choose content"
+msgstr "Velg innhold"
+
+msgid "Choose languages"
+msgstr "Velg språk"
+
+msgid "Choose section"
+msgstr "Velg seksjon"
+
+msgid "Choose the languages visitors can use. Existing translations are kept when a language is removed."
+msgstr "Velg språkene besøkende kan bruke. Eksisterende oversettelser beholdes når et språk fjernes."
+
+msgid "Choose translation and publication settings"
+msgstr "Velg oversettelse og publisering"
+
+msgid "Choose website languages"
+msgstr "Velg språk på nettstedet"
+
+msgid "Choose what to delete, acknowledge the consequences and type DELETE."
+msgstr "Velg hva som skal slettes, bekreft konsekvensene og skriv DELETE."
+
+msgid "Choose your target languages"
+msgstr "Velg målspråk"
+
+msgid "Configure the NettNær connection first."
+msgstr "Konfigurer NettNær-tilkoblingen først."
+
+msgid "Confirm that you reviewed these drafts."
+msgstr "Bekreft at du har kontrollert disse utkastene."
+
+msgid "Connect once. Choose languages. Stay in control."
+msgstr "Koble til én gang. Velg språk. Behold kontrollen."
+
+msgid "Connect subscription"
+msgstr "Koble til abonnement"
+
+msgid "Connect this website"
+msgstr "Koble til dette nettstedet"
+
+msgid "Connection"
+msgstr "Tilkobling"
+
+msgid "Connection code"
+msgstr "Tilkoblingskode"
+
+msgid "Connection needs a new check"
+msgstr "Tilkoblingen må kontrolleres på nytt"
+
+msgid "Connection needs attention"
+msgstr "Tilkoblingen må følges opp"
+
+msgid "Connection token saved. Leave blank to keep it."
+msgstr "Tilkoblingsnøkkel er lagret. La feltet stå tomt for å beholde den."
+
+msgid "Connection verified"
+msgstr "Tilkobling bekreftet"
+
+msgid "Contact this website’s owner about text or personal data on this website. Local deletion does not delete service-side records, cancel a subscription or revoke a copied token. Contact NettNær through your account for those actions."
+msgstr "Kontakt eieren av dette nettstedet om tekst eller personopplysninger på nettstedet. Lokal sletting sletter ikke sentrale tjenesteregistreringer, sier ikke opp et abonnement og tilbakekaller ikke en kopiert nøkkel. Kontakt NettNær via kontoen din om dette."
+
+msgid "Could not read a complete public HTML page. Existing translations were kept."
+msgstr "Kunne ikke lese en komplett offentlig HTML-side. Eksisterende oversettelser ble beholdt."
+
+msgid "Could not retrieve the service status. Check the connection and subscription, then try the status check again."
+msgstr "Kunne ikke hente status fra tjenesten. Kontroller tilkobling og abonnement, og prøv statuskontrollen igjen."
+
+msgid "Could not retrieve usage. The saved connection has not been changed."
+msgstr "Kunne ikke hente forbruk. Den lagrede tilkoblingen er ikke endret."
+
+msgid "Could not save these drafts. Contact NettNær."
+msgstr "Kunne ikke lagre utkastene. Kontakt NettNær."
+
+msgid "Could not store the connection token."
+msgstr "Kunne ikke lagre tilkoblingsnøkkelen."
+
+msgid "Create an account and choose a subscription"
+msgstr "Opprett konto og velg abonnement"
+
+msgid "Custom"
+msgstr "Egendefinert"
+
+msgid "Data processing agreement"
+msgstr "Databehandleravtale"
+
+msgid "Delete"
+msgstr "Slett"
+
+msgid "Delete selected local data"
+msgstr "Slett valgte lokale data"
+
+msgid "Deletion failed. Try again or contact support."
+msgstr "Slettingen mislyktes. Prøv igjen eller kontakt kundestøtte."
+
+msgid "Deletion was not completed. The service has been disconnected. Try again or contact support."
+msgstr "Slettingen ble ikke fullført. Tjenesten er koblet fra. Prøv igjen eller kontakt kundestøtte."
+
+msgid "Disabled"
+msgstr "Av"
+
+msgid "Disconnect NettNær service"
+msgstr "Koble fra NettNær-tjenesten"
+
+msgid "Do I need a new code after an update?"
+msgstr "Trenger jeg ny kode etter en oppdatering?"
+
+msgid "Dynamic homepage (latest posts)"
+msgstr "Dynamisk forside (siste innlegg)"
+
+msgid "Edit the section below and save the changes together. Changes to published texts become public when saved."
+msgstr "Rediger seksjonen nedenfor og lagre endringene samlet. Endringer i publiserte tekster blir synlige når du lagrer."
+
+msgid "Enable and confirm the NettNær translation service first."
+msgstr "Aktiver og bekreft NettNærs oversettelsestjeneste først."
+
+msgid "Enable the NettNær service before contacting it."
+msgstr "Aktiver NettNær-tjenesten før du kontakter den."
+
+msgid "Enable translation via NettNær and the providers described in the service privacy policy."
+msgstr "Aktiver oversettelse via NettNær og leverandørene beskrevet i tjenestens personvernerklæring."
+
+msgid "Enabled"
+msgstr "På"
+
+msgid "Enter the HTTPS service address supplied by NettNær."
+msgstr "Skriv inn HTTPS-adressen du har fått fra NettNær."
+
+msgid "Enter translated text before approval."
+msgstr "Skriv inn oversettelsen før godkjenning."
+
+msgid "Existing approvals stay locked. Missing, changed and newly added texts are excluded."
+msgstr "Tidligere godkjenninger forblir låst. Manglende, endrede og nye tekster tas ikke med."
+
+msgid "Export all translations (JSON)"
+msgstr "Eksporter alle oversettelser (JSON)"
+
+msgid "Export translations first if you may need them. Deletion cannot be undone here. Deleting job data or all translation data disconnects this website and disables automatic translation/publication. Reconnecting and translating missing texts later can use paid characters again. Already accepted server jobs can finish. Billing, central service records, backups and visitors’ browser storage are not deleted by this action."
+msgstr "Eksporter oversettelsene først hvis du kan få bruk for dem. Sletting kan ikke angres her. Sletting av jobbdata eller alle oversettelsesdata kobler fra nettstedet og slår av automatisk oversettelse og publisering. Ny tilkobling og oversettelse av manglende tekster kan bruke betalte tegn på nytt. Jobber som allerede er mottatt på serveren, kan fullføres. Betaling, sentrale tjenesteregistreringer, sikkerhetskopier og besøkendes nettleserlagring slettes ikke av denne handlingen."
+
+msgid "Finish without reviewing every text"
+msgstr "Fullfør uten å kontrollere hver tekst"
+
+msgid "For manual setup and backups. Your saved connection is kept during updates."
+msgstr "For manuelt oppsett og sikkerhetskopier. Den lagrede tilkoblingen beholdes ved oppdateringer."
+
+msgid "Get a connection code from your NettNær account. The key is saved automatically after website verification."
+msgstr "Hent en tilkoblingskode fra NettNær-kontoen din. Nøkkelen lagres automatisk når nettstedet er bekreftet."
+
+msgid "Get a connection code from your account and paste it below. Your account opens in a new tab. The key is saved automatically after website verification."
+msgstr "Hent en tilkoblingskode på kontoen din, og lim den inn nedenfor. Kundesiden åpnes i en ny fane. Nøkkelen lagres automatisk når nettstedet er bekreftet."
+
+msgid "Get started – four steps"
+msgstr "Kom i gang – fire steg"
+
+msgid "Go"
+msgstr "Gå"
+
+msgid "Help and common questions"
+msgstr "Hjelp og vanlige spørsmål"
+
+msgid "Help centre"
+msgstr "Hjelpesenter"
+
+msgid "I reviewed the translated drafts shown on this page."
+msgstr "Jeg har kontrollert de oversatte utkastene som vises på denne siden."
+
+msgid "I trust automatic translations. Publish new machine translations directly."
+msgstr "Jeg stoler på automatisk oversettelse. Publiser nye maskinoversettelser direkte."
+
+msgid "I trust these translations. Approve and publish all completed drafts for this page and language."
+msgstr "Jeg stoler på oversettelsene. Godkjenn og publiser alle ferdige utkast for denne siden og dette språket."
+
+msgid "I understand the selected data will be permanently deleted locally."
+msgstr "Jeg forstår at de valgte dataene slettes permanent lokalt."
+
+msgid "I want to connect this website to my subscription and enable translation through NettNær. Public page text may be sent to the service and its translation providers."
+msgstr "Jeg vil koble dette nettstedet til abonnementet og aktivere oversettelse via NettNær. Offentlige sidetekster kan sendes til tjenesten og dens oversettelsesleverandører."
+
+msgid "Invalid NettNær connection token."
+msgstr "Ugyldig NettNær-tilkoblingsnøkkel."
+
+msgid "Invalid form data."
+msgstr "Ugyldige skjemadata."
+
+msgid "It may be new, changed or awaiting approval. Check the page and language, the automatic publication setting and the job message. Forms and technical content are excluded."
+msgstr "Teksten kan være ny, endret eller vente på godkjenning. Kontroller aktuell side og språk, innstillingen for automatisk publisering og jobbmeldingen. Skjemaer og teknisk innhold er unntatt."
+
+msgid "Job overview covers the 200 newest jobs."
+msgstr "Jobboversikten viser de 200 nyeste jobbene."
+
+msgid "Jobs that need attention"
+msgstr "Jobber som må følges opp"
+
+msgid "Language"
+msgstr "Språk"
+
+msgid "Language switcher order"
+msgstr "Rekkefølge i språkvelgeren"
+
+msgid "Language switcher position"
+msgstr "Plassering av språkvelger"
+
+msgid "Languages"
+msgstr "Språk"
+
+msgid "Last checked: "
+msgstr "Sist kontrollert: "
+
+msgid "Legacy direct-provider job stopped. Start a new NettNær job."
+msgstr "Eldre jobb med direkte leverandørtilkobling er stoppet. Start en ny NettNær-jobb."
+
+msgid "Most used in this browser"
+msgstr "Mest brukt i denne nettleseren"
+
+msgid "My NettNær account ↗"
+msgstr "Min NettNær-konto ↗"
+
+msgid "Name or language code"
+msgstr "Navn eller språkkode"
+
+msgid "Needs attention"
+msgstr "Må kontrolleres"
+
+msgid "NettNær"
+msgstr "NettNær"
+
+msgid "NettNær Language"
+msgstr "NettNær Language"
+
+msgid "NettNær connection token"
+msgstr "NettNær-tilkoblingsnøkkel"
+
+msgid "NettNær handles translation providers in the background. Only a customer connection token belongs here. Provider API keys stay with NettNær."
+msgstr "NettNær håndterer oversettelsestjenestene i bakgrunnen. Her bruker du bare kundens tilkoblingsnøkkel. Leverandørenes API-nøkler lagres hos NettNær."
+
+msgid "NettNær is checking this job. Existing translations are unaffected."
+msgstr "NettNær kontrollerer denne jobben. Eksisterende oversettelser fungerer som før."
+
+msgid "NettNær resources"
+msgstr "NettNær-lenker"
+
+msgid "NettNær service privacy notice"
+msgstr "Personvernerklæring for NettNærs tjeneste"
+
+msgid "NettNær subscription and connection"
+msgstr "NettNær-abonnement og tilkobling"
+
+msgid "New machine translations publish automatically."
+msgstr "Nye maskinoversettelser publiseres automatisk."
+
+msgid "New machine translations use characters. Translating the same source into three languages counts separately for each language. Viewing saved translations and manual editing do not use characters."
+msgstr "Nye maskinoversettelser bruker tegn. Den samme teksten til tre språk teller én gang for hvert språk. Visning av lagrede oversettelser og manuell redigering bruker ikke tegn."
+
+msgid "New public pages and changed texts are translated to your selected languages in the background. Manual translations and existing approvals are preserved. Translation usage is billed under your subscription."
+msgstr "Nye offentlige sider og endrede tekster oversettes til valgte språk i bakgrunnen. Manuelle oversettelser og tidligere godkjenninger beholdes. Forbruk belastes abonnementet ditt."
+
+msgid "Next"
+msgstr "Neste"
+
+msgid "No connection token saved yet."
+msgstr "Ingen tilkoblingsnøkkel er lagret ennå."
+
+msgid "No languages match. Try a different name or turn off the selected filter. If the list is empty, check your connection above."
+msgstr "Ingen språk passer. Prøv et annet navn eller slå av filteret for valgte språk. Hvis listen er tom, kontroller tilkoblingen ovenfor."
+
+msgid "No missing texts to translate. Existing drafts and approvals are kept."
+msgstr "Ingen manglende tekster å oversette. Eksisterende utkast og godkjenninger beholdes."
+
+msgid "No page texts found. Existing translations were kept."
+msgstr "Fant ingen sidetekster. Eksisterende oversettelser ble beholdt."
+
+msgid "No service languages available yet. Contact NettNær."
+msgstr "Ingen språk er tilgjengelige fra tjenesten ennå. Kontakt NettNær."
+
+msgid "No. A normal update keeps your connection and translations. Use Check status to verify the saved connection."
+msgstr "Nei. En vanlig oppdatering beholder tilkoblingen og oversettelsene. Bruk «Kontroller status» for å kontrollere den lagrede tilkoblingen."
+
+msgid "Not connected"
+msgstr "Ikke tilkoblet"
+
+msgid "One language per line: code|Name"
+msgstr "Ett språk per linje: kode|Navn"
+
+msgid "Only new machine translations use the allowance. Each target language counts separately. Viewing saved translations and manual editing do not use characters."
+msgstr "Bare nye maskinoversettelser bruker av kvoten. Hvert målspråk teller separat. Visning av lagrede oversettelser og manuell redigering bruker ingen tegn."
+
+msgid "Open My NettNær account, then Manage subscription and payment. Disconnecting the WordPress plugin does not cancel the subscription."
+msgstr "Åpne Min NettNær-konto og deretter «Administrer abonnement og betaling». Å koble fra WordPress-utvidelsen sier ikke opp abonnementet."
+
+msgid "Open my NettNær account"
+msgstr "Åpne Min NettNær-konto"
+
+msgid "Open translation"
+msgstr "Åpne oversettelse"
+
+msgid "OpenSSL is required to store the connection token."
+msgstr "OpenSSL kreves for å lagre tilkoblingsnøkkelen."
+
+msgid "Optional language-usage memory is off by default. If a visitor chooses it, language counts are stored only in that browser for up to 30 days to sort the language list. The counts are not sent to NettNær. Uncheck the choice or clear site data to delete them; expiry is applied on the next visit. This plugin does not add analytics or language cookies."
+msgstr "Valgfritt minne for språkbruk er av som standard. Hvis en besøkende velger dette, lagres språktellinger bare i den nettleseren i opptil 30 dager for å sortere språklisten. Tellingene sendes ikke til NettNær. Fjern avkrysningen eller slett nettstedsdata for å slette dem. Utløp håndteres ved neste besøk. Utvidelsen legger ikke til analyseverktøy eller språkinformasjonskapsler."
+
+msgid "Order"
+msgstr "Rekkefølge"
+
+msgid "Order %s"
+msgstr "Rekkefølge for %s"
+
+msgid "Original text, translations, editor user IDs, edit times and job state are stored in this website’s WordPress database. The customer connection token is encrypted and bound to its configured HTTPS service address. Provider keys stay on the service. Existing translations are retained during updates, deactivation and subscription cancellation. Administrators can export translations and explicitly delete unused text copies, job data or all local translation data. Permanent deletion of a page removes its local translation data; trashing a page does not. Completed and cancelled local job records are removed after seven days by scheduled cleanup; paused and unfinished jobs need administrator review. Backups follow this website’s separate retention policy."
+msgstr "Originaltekst, oversettelser, redaktørers bruker-ID-er, endringstidspunkt og jobbstatus lagres i dette nettstedets WordPress-database. Kundens tilkoblingsnøkkel er kryptert og bundet til den konfigurerte HTTPS-tjenesteadressen. Leverandørnøkler beholdes på tjenesten. Eksisterende oversettelser beholdes ved oppdatering, deaktivering og oppsigelse av abonnement. Administratorer kan eksportere oversettelser og uttrykkelig slette ubrukte tekstkopier, jobbdata eller alle lokale oversettelsesdata. Permanent sletting av en side fjerner sidens lokale oversettelsesdata. Å flytte siden til papirkurven gjør ikke det. Fullførte og avbrutte lokale jobbregistreringer slettes etter sju dager ved planlagt opprydding. Pausede og uferdige jobber må gjennomgås av administrator. Sikkerhetskopier følger nettstedets egne oppbevaringsrutiner."
+
+msgid "Page"
+msgstr "Side"
+
+msgid "Page no longer available"
+msgstr "Siden finnes ikke lenger"
+
+msgid "Page or post"
+msgstr "Side eller innlegg"
+
+msgid "Paste the connection code and confirm the data transfer."
+msgstr "Lim inn tilkoblingskoden og godkjenn dataoverføringen."
+
+msgid "Period ends: "
+msgstr "Perioden slutter: "
+
+msgid "Permissions, language or connection settings changed."
+msgstr "Tilgang, språk eller tilkoblingsinnstillinger er endret."
+
+msgid "Permissions, language or connection settings have changed. Check these settings before continuing."
+msgstr "Rettigheter, språk eller tilkoblingsinnstillinger er endret. Kontroller innstillingene før du fortsetter."
+
+msgid "Pin %s to top"
+msgstr "Fest %s øverst"
+
+msgid "Pin to top"
+msgstr "Fest øverst"
+
+msgid "Plans and prices"
+msgstr "Abonnement og priser"
+
+msgid "Previous"
+msgstr "Forrige"
+
+msgid "Privacy and local data"
+msgstr "Personvern og lokale data"
+
+msgid "Purchased extra characters available: %s. Unused extra characters do not expire."
+msgstr "Kjøpte ekstrategn tilgjengelig: %s. Ubrukte ekstrategn utløper ikke."
+
+msgid "Purchased extra characters: "
+msgstr "Kjøpte ekstrategn: "
+
+msgid "Quick help"
+msgstr "Hurtighjelp"
+
+msgid "Read and approve the fixed homepage texts here. Edit article titles and excerpts in each article’s translation."
+msgstr "Les inn og godkjenn de faste forsidetekstene her. Rediger artikkeltitler og ingresser i oversettelsen for hver artikkel."
+
+msgid "Read page texts"
+msgstr "Les inn sidetekster"
+
+msgid "Read page texts to detect sections."
+msgstr "Les inn sidetekster for å finne seksjonene."
+
+msgid "Read the current public page, then translate and approve individual texts. New or changed text stays in the original language until reviewed. Automatic translation uses the configured provider only after you start a job."
+msgstr "Les inn den offentlige siden. Oversett og godkjenn deretter tekstene. Ny eller endret tekst vises på originalspråket til den er kontrollert. Automatisk oversettelse bruker den valgte tjenesten først når du starter en jobb."
+
+msgid "Reading page texts could not be completed. Please retry."
+msgstr "Kunne ikke fullføre innlesingen. Prøv igjen."
+
+msgid "Ready for review"
+msgstr "Klar til gjennomgang"
+
+msgid "Reconnect this website before using a changed service address."
+msgstr "Koble til nettstedet på nytt før en endret tjenesteadresse brukes."
+
+msgid "Refresh job status"
+msgstr "Oppdater jobbstatus"
+
+msgid "Reload the page and confirm your choice."
+msgstr "Last inn siden på nytt og bekreft valget."
+
+msgid "Remember language usage on this device for 30 days (optional). Uncheck to delete."
+msgstr "Husk språkbruk på denne enheten i 30 dager (valgfritt). Fjern avkryssingen for å slette."
+
+msgid "Resume job"
+msgstr "Fortsett jobb"
+
+msgid "Resume or cancel the existing job first."
+msgstr "Fortsett eller avbryt den eksisterende jobben først."
+
+msgid "Review drafts before publication."
+msgstr "Se gjennom utkast før publisering."
+
+msgid "Reviewed text translations inside the original website, preserving images and layout. Connects to the paid NettNær translation service."
+msgstr "Kontrollerte tekstoversettelser på det opprinnelige nettstedet med bilder og oppsett bevart. Kobles til NettNærs betalte oversettelsestjeneste."
+
+msgid "Save automatic translation settings"
+msgstr "Lagre automatisk oversettelse"
+
+msgid "Save connection"
+msgstr "Lagre tilkobling"
+
+msgid "Save language order"
+msgstr "Lagre språk­rekkefølge"
+
+msgid "Save language settings"
+msgstr "Lagre språkinnstillinger"
+
+msgid "Save placement"
+msgstr "Lagre plassering"
+
+msgid "Save section changes"
+msgstr "Lagre endringer i seksjonen"
+
+msgid "Save selected languages"
+msgstr "Lagre valgte språk"
+
+msgid "Save translation"
+msgstr "Lagre oversettelse"
+
+msgid "Saved connection – not checked"
+msgstr "Tilkobling lagret – ikke kontrollert"
+
+msgid "Saved."
+msgstr "Lagret."
+
+msgid "Search languages"
+msgstr "Søk etter språk"
+
+msgid "Search using a local name, English name or language code."
+msgstr "Søk med norsk navn, engelsk navn, språkets eget navn eller språkkode."
+
+msgid "Section"
+msgstr "Seksjon"
+
+msgid "Send these public page texts and the page title through NettNær to generate editable translation drafts under our subscription."
+msgstr "Send disse offentlige sidetekstene og sidetittelen via NettNær for å lage redigerbare oversettelsesutkast under abonnementet vårt."
+
+msgid "Service address"
+msgstr "Tjenesteadresse"
+
+msgid "Service address (HTTPS)"
+msgstr "Tjenesteadresse (HTTPS)"
+
+msgid "Service privacy notice"
+msgstr "Tjenestens personvernerklæring"
+
+msgid "Service terms"
+msgstr "Tjenestevilkår"
+
+msgid "Set up connection"
+msgstr "Sett opp tilkobling"
+
+msgid "Shortcode only"
+msgstr "Bare kortkode"
+
+msgid "Show selected only"
+msgstr "Vis bare valgte"
+
+msgid "Sorting"
+msgstr "Sortering"
+
+msgid "Source language code"
+msgstr "Språkkode for originalen"
+
+msgid "Source language: "
+msgstr "Originalspråk: "
+
+msgid "Stop receiving this job"
+msgstr "Stopp mottak av denne jobben"
+
+msgid "Subscription usage"
+msgstr "Abonnementsforbruk"
+
+msgid "Target language"
+msgstr "Målspråk"
+
+msgid "The NettNær connection or subscription needs attention. Contact NettNær."
+msgstr "NettNær-tilkoblingen eller abonnementet må kontrolleres. Kontakt NettNær."
+
+msgid "The automatic translation owner needs administrator access."
+msgstr "Administratoren for automatisk oversettelse må ha administratortilgang."
+
+msgid "The code has expired or has already been used. Get a new code from your account."
+msgstr "Koden er utløpt eller allerede brukt. Hent en ny kode på kundesiden."
+
+msgid "The connection could not be completed. Try the same code again."
+msgstr "Tilkoblingen kunne ikke fullføres. Prøv samme kode igjen."
+
+msgid "The connection has changed since this job started. Check the connection before continuing."
+msgstr "Tilkoblingen er endret siden jobben startet. Kontroller tilkoblingen før du fortsetter."
+
+msgid "The exact cause is not recorded locally. Use Check details to retrieve the current service status, or contact NettNær."
+msgstr "Den konkrete årsaken er ikke registrert lokalt. Bruk «Kontroller detaljer» for å hente status fra tjenesten, eller kontakt NettNær."
+
+msgid "The old whole-page translation is retained as legacy data but no longer replaces your website."
+msgstr "Den gamle helsideoversettelsen er bevart, men erstatter ikke lenger nettsiden."
+
+msgid "The original changed. Reload and review it before saving."
+msgstr "Originalen er endret. Last inn på nytt og kontroller den før du lagrer."
+
+msgid "The page is missing or you do not have access."
+msgstr "Siden mangler, eller du har ikke tilgang."
+
+msgid "The result is ready on the service, but has not been saved here. Open the job to continue receiving it."
+msgstr "Resultatet er klart på tjenesten, men er ikke lagret her. Åpne jobben for å fortsette mottaket."
+
+msgid "The selected local data has been deleted."
+msgstr "De valgte lokale dataene er slettet."
+
+msgid "The server could not read its own public page. Check loopback access."
+msgstr "Serveren kunne ikke lese sin egen offentlige side. Kontroller tilgang til eget nettsted."
+
+msgid "The service could not confirm the result. NettNær must check the job before a retry to avoid duplicate processing."
+msgstr "Tjenesten kunne ikke bekrefte resultatet. NettNær må kontrollere jobben før nytt forsøk for å unngå dobbeltbehandling."
+
+msgid "The service could not verify this website. Check that it is publicly accessible over HTTPS."
+msgstr "Tjenesten kunne ikke bekrefte nettstedet. Kontroller at nettstedet er offentlig tilgjengelig over HTTPS."
+
+msgid "The service is still processing this job. Open the job to continue checking its status."
+msgstr "Tjenesten behandler fortsatt jobben. Åpne jobben for å fortsette statuskontrollen."
+
+msgid "The service is waiting before a new attempt. Open the job to continue checking its status."
+msgstr "Tjenesten venter før et nytt forsøk. Åpne jobben for å fortsette statuskontrollen."
+
+msgid "The service result has expired. Open the translation editor and check which texts are still missing."
+msgstr "Resultatet på tjenesten har utløpt. Åpne oversettelsen og kontroller hvilke tekster som fortsatt mangler."
+
+msgid "The service still has this job in its queue. Open the job to continue checking its status."
+msgstr "Jobben står fortsatt i kø hos tjenesten. Åpne jobben for å fortsette statuskontrollen."
+
+msgid "The source language is shown first. Pin priority languages at the top. Lower numbers appear first in custom sorting and among pinned languages. Usage sorting requires the visitor to choose device storage. Without that choice, the normal order remains. The choice lasts 30 days and can be withdrawn in the switcher."
+msgstr "Originalspråket vises først. Fest prioriterte språk øverst. Lave tall vises først i egendefinert sortering og blant festede språk. Brukssortering krever at den besøkende velger lagring på enheten. Uten dette valget beholdes normal rekkefølge. Valget varer i 30 dager og kan trekkes tilbake i språkvelgeren."
+
+msgid "The source language must be in the language list."
+msgstr "Originalspråket må være med i språklisten."
+
+msgid "The subscription allowance is not available yet. Check payment and connection status."
+msgstr "Abonnementets kvote er ikke tilgjengelig ennå. Kontroller betaling og tilkobling."
+
+msgid "The subscription is not paid or active."
+msgstr "Abonnementet er ikke betalt eller aktivt."
+
+msgid "The translation could not be saved."
+msgstr "Oversettelsen kunne ikke lagres."
+
+msgid "The translations could not be saved. Contact NettNær."
+msgstr "Oversettelsene kunne ikke lagres. Kontakt NettNær."
+
+msgid "The website is connected to your subscription. The key has been saved."
+msgstr "Nettstedet er koblet til abonnementet. Nøkkelen er lagret."
+
+msgid "This connection does not use a metered subscription allowance."
+msgstr "Denne tilkoblingen har ikke en abonnementsbasert tegnkvote."
+
+msgid "This job has ended. Start a new translation only if needed."
+msgstr "Denne jobben er avsluttet. Start en ny oversettelse bare hvis det er nødvendig."
+
+msgid "This language pair is not available. Check the source and target language."
+msgstr "Dette språkparet er ikke tilgjengelig. Kontroller originalspråk og målspråk."
+
+msgid "This language pair is not currently available. Contact NettNær."
+msgstr "Dette språkparet er ikke tilgjengelig nå. Kontakt NettNær."
+
+msgid "This source text changed. Read the page texts again."
+msgstr "Originalteksten er endret. Les inn sidetekstene på nytt."
+
+msgid "This subscription has reached its website limit."
+msgstr "Abonnementet har nådd grensen for nettsteder."
+
+msgid "This website uses NettNær Language. When the website administrator connects and enables the service, selected public text, page titles, source and target languages, request/job identifiers and the website address are sent to NettNær for translation. NettNær uses the translation provider described in its service privacy notice. Publicly displayed names, comments, menus and footer text can be included. Images, complete HTML documents and visitor login cookies are not sent to the translation service by this plugin."
+msgstr "Dette nettstedet bruker NettNær Language. Når nettstedets administrator kobler til og aktiverer tjenesten, sendes valgte offentlige tekster, sidetitler, kilde- og målspråk, forespørsels- og jobbidentifikatorer og nettstedsadressen til NettNær for oversettelse. NettNær bruker oversettelsesleverandøren som er beskrevet i tjenestens personvernerklæring. Offentlig viste navn, kommentarer, menyer og bunntekst kan inngå. Bilder, komplette HTML-dokumenter og besøkendes innloggingsinformasjonskapsler sendes ikke til oversettelsestjenesten av denne utvidelsen."
+
+msgid "Top of page"
+msgstr "Øverst på siden"
+
+msgid "Translate missing texts"
+msgstr "Oversett manglende tekster"
+
+msgid "Translate text inside the original website. Images, sections, buttons and layout are kept. Untranslated text remains in the original language."
+msgstr "Oversett teksten i den opprinnelige nettsiden. Bilder, seksjoner, knapper og oppsett beholdes. Uoversatt tekst vises på originalspråket."
+
+msgid "Translate to selected language"
+msgstr "Oversett til valgt språk"
+
+msgid "Translating"
+msgstr "Oversetter"
+
+msgid "Translation"
+msgstr "Oversettelse"
+
+msgid "Translation allowance"
+msgstr "Oversettelseskvote"
+
+msgid "Translation allowance is unavailable or insufficient. Existing translations remain visible. New translations retry automatically."
+msgstr "Oversettelseskvoten er ikke tilgjengelig eller er for liten. Eksisterende oversettelser vises fortsatt. Nye oversettelser forsøkes igjen automatisk."
+
+msgid "Translation pages"
+msgstr "Oversettelsessider"
+
+msgid "Translation service disabled"
+msgstr "Oversettelsestjenesten er slått av"
+
+msgid "Translation work"
+msgstr "Oversettelsesarbeid"
+
+msgid "Translation work is running. Wait a moment and try again."
+msgstr "Oversettelsesarbeid pågår. Vent litt og prøv igjen."
+
+msgid "Type DELETE to confirm"
+msgstr "Skriv DELETE for å bekrefte"
+
+msgid "Unknown action."
+msgstr "Ukjent handling."
+
+msgid "Unlock for editing"
+msgstr "Lås opp for redigering"
+
+msgid "Unlock this text before editing."
+msgstr "Lås opp teksten før redigering."
+
+msgid "Unlock this translation before editing."
+msgstr "Lås opp oversettelsen før du redigerer."
+
+msgid "Untitled page"
+msgstr "Side uten tittel"
+
+msgid "Unused text copies only (keep active translations)"
+msgstr "Bare ubrukte tekstkopier (behold aktive oversettelser)"
+
+msgid "Updates and deactivation keep translations. Completed/cancelled job records expire after seven days when WordPress cron runs. Unfinished jobs are retained for safe follow-up. Permanent page deletion removes its translations; moving to trash keeps them."
+msgstr "Oppdatering og deaktivering beholder oversettelsene. Fullførte og avbrutte jobbregistreringer utløper etter sju dager når WordPress cron kjører. Uferdige jobber beholdes for trygg oppfølging. Permanent sletting av en side fjerner sidens oversettelser. Flytting til papirkurven beholder dem."
+
+msgid "Usage is not available here yet. Use Check status to retrieve it. Payment and cancellation details are shown in your NettNær account."
+msgstr "Forbruk er ikke tilgjengelig her ennå. Bruk «Kontroller status» for å hente det. Betaling og oppsigelse vises på NettNær-kontoen din."
+
+msgid "Use a Shortcode block for a custom switcher position."
+msgstr "Bruk en Kortkode-blokk for egen plassering av språkvelgeren."
+
+msgid "Use your NettNær account to manage payment and get a connection code."
+msgstr "Bruk NettNær-kontoen for å administrere betaling og hente en tilkoblingskode."
+
+msgid "View language version"
+msgstr "Vis språkversjon"
+
+msgid "Waiting for NettNær. The job will retry safely in the background."
+msgstr "Venter på NettNær. Jobben forsøker på nytt i bakgrunnen uten å opprette en ny oversettelsesjobb."
+
+msgid "What uses my allowance?"
+msgstr "Hva bruker tegnkvoten?"
+
+msgid "When enabled, public page text, page titles, source and target languages, and this site address are sent to NettNær. NettNær forwards text to its configured translation providers. Images, login cookies and complete page HTML are not sent. Automatic translation can include newly published pages and later changes."
+msgstr "Når tjenesten er aktivert, sendes offentlige sidetekster, sidetitler, originalspråk, målspråk og nettadressen til NettNær. NettNær videresender tekst til sine valgte oversettelsesleverandører. Bilder, innloggingskapsler og fullstendig HTML sendes ikke. Automatisk oversettelse kan omfatte nye publiserte sider og senere endringer."
+
+msgid "Where do I change my card or cancel?"
+msgstr "Hvor bytter jeg kort eller sier opp?"
+
+msgid "Why is a text still in the source language?"
+msgstr "Hvorfor vises en tekst fortsatt på originalspråket?"
+
+msgid "Yes. Open a page and target language below. Saved manual corrections are protected from later automatic translations. Check the publication message before saving changes to published text."
+msgstr "Ja. Åpne siden og målspråket nedenfor. Lagrede manuelle rettelser beskyttes mot senere automatiske oversettelser. Les publiseringsmeldingen før du lagrer endringer i publisert tekst."
+
+msgid "You cannot edit this translation."
+msgstr "Du kan ikke redigere denne oversettelsen."
+
+msgid "Your translation overview"
+msgstr "Din oversettelsesoversikt"
+
+msgid "included characters available"
+msgstr "inkluderte tegn tilgjengelig"
+
+msgid "target languages"
+msgstr "målspråk"
+
+msgid "%s characters available in total"
+msgstr "%s tegn tilgjengelig totalt"
+
+msgid "Included allowance: %1$s · %2$s used · %3$s reserved · %4$s available."
+msgstr "Inkludert kvote: %1$s · %2$s brukt · %3$s reservert · %4$s tilgjengelig."
+
+msgid "At least 80% of the included allowance is used or reserved."
+msgstr "Minst 80 % av den inkluderte kvoten er brukt eller reservert."
+
+msgid "Period ends: %s."
+msgstr "Perioden slutter %s."
+
+msgid "80% or more of the included allowance is used or reserved. New translations pause when the allowance is insufficient. Existing translations remain visible."
+msgstr "Minst 80 % av den inkluderte kvoten er brukt eller reservert. Nye oversettelser settes på pause når den tilgjengelige saldoen er for lav. Lagrede oversettelser vises fortsatt."

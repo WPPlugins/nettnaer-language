@@ -1,0 +1,1211 @@
+# Copyright (C) 2026 NettNær
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-14T18:02:44+00:00\n"
+"Project-Id-Version: NettNær Language 0.8.20\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/nettnaer-language\n"
+"X-Domain: nettnaer-language\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: nettnaer-language.php:3
+#: nettnaer-language.php:163
+msgid "NettNær Language"
+msgstr ""
+
+#. Description of the plugin
+#: nettnaer-language.php:4
+msgid "Reviewed text translations inside the original website, preserving images and layout. Connects to the paid NettNær translation service."
+msgstr ""
+
+#. Author of the plugin
+#: nettnaer-language.php:8
+msgid "NettNær"
+msgstr ""
+
+#. Author URI of the plugin
+#: nettnaer-language.php:9
+msgid "https://xn--nettnr-tua.no/"
+msgstr ""
+
+#: includes/automation.php:21
+msgid "Invalid NettNær connection token."
+msgstr ""
+
+#: includes/automation.php:23
+#: includes/automation.php:44
+msgid "Enter the HTTPS service address supplied by NettNær."
+msgstr ""
+
+#: includes/automation.php:24
+msgid "OpenSSL is required to store the connection token."
+msgstr ""
+
+#: includes/automation.php:26
+#: includes/automation.php:29
+msgid "Could not store the connection token."
+msgstr ""
+
+#: includes/automation.php:46
+msgid "A new service address requires a new connection code or a new token. The saved connection has not been changed."
+msgstr ""
+
+#: includes/automation.php:66
+msgid "Enable the NettNær service before contacting it."
+msgstr ""
+
+#: includes/automation.php:67
+#: includes/automation.php:109
+msgid "Configure the NettNær connection first."
+msgstr ""
+
+#: includes/automation.php:70
+msgid "Reconnect this website before using a changed service address."
+msgstr ""
+
+#: includes/automation.php:72
+#: includes/automation.php:75
+#: includes/automation.php:80
+#: includes/automation.php:156
+msgid "Waiting for NettNær. The job will retry safely in the background."
+msgstr ""
+
+#: includes/automation.php:74
+msgid "Translation allowance is unavailable or insufficient. Existing translations remain visible. New translations retry automatically."
+msgstr ""
+
+#: includes/automation.php:77
+msgid "This language pair is not currently available. Contact NettNær."
+msgstr ""
+
+#: includes/automation.php:77
+msgid "The NettNær connection or subscription needs attention. Contact NettNær."
+msgstr ""
+
+#: includes/automation.php:84
+msgid "No service languages available yet. Contact NettNær."
+msgstr ""
+
+#: includes/automation.php:108
+msgid "Enable and confirm the NettNær translation service first."
+msgstr ""
+
+#: includes/automation.php:111
+#: includes/automation.php:198
+msgid "Another translation operation is running. Try again shortly."
+msgstr ""
+
+#: includes/automation.php:114
+msgid "Resume or cancel the existing job first."
+msgstr ""
+
+#: includes/automation.php:116
+msgid "No missing texts to translate. Existing drafts and approvals are kept."
+msgstr ""
+
+#: includes/automation.php:128
+msgid "Legacy direct-provider job stopped. Start a new NettNær job."
+msgstr ""
+
+#: includes/automation.php:132
+msgid "Permissions, language or connection settings changed."
+msgstr ""
+
+#: includes/automation.php:140
+msgid "A text is too long. Split or translate it manually."
+msgstr ""
+
+#: includes/automation.php:159
+#: includes/automation.php:161
+#: includes/automation.php:162
+msgid "NettNær is checking this job. Existing translations are unaffected."
+msgstr ""
+
+#: includes/automation.php:167
+msgid "Could not save these drafts. Contact NettNær."
+msgstr ""
+
+#: includes/automation.php:201
+msgid "This job has ended. Start a new translation only if needed."
+msgstr ""
+
+#: includes/automation.php:208
+#: includes/automation.php:212
+msgid "Reload the page and confirm your choice."
+msgstr ""
+
+#: includes/automation.php:215
+msgid "Confirm that you reviewed these drafts."
+msgstr ""
+
+#: includes/automation.php:232
+msgid "Translation allowance"
+msgstr ""
+
+#: includes/automation.php:233
+msgid "The subscription allowance is not available yet. Check payment and connection status."
+msgstr ""
+
+#. translators: %1$s: used characters; %2$s: reserved characters; %3$s: subscription allowance.
+#: includes/automation.php:236
+#, php-format
+msgid "%1$s used + %2$s reserved / %3$s characters shared across the subscription."
+msgstr ""
+
+#. translators: %1$s: available characters; %2$s: renewal date.
+#: includes/automation.php:239
+#, php-format
+msgid "Available: %1$s characters. Renews: %2$s."
+msgstr ""
+
+#. translators: %s: available purchased extra characters.
+#: includes/automation.php:242
+#, php-format
+msgid "Purchased extra characters available: %s. Unused extra characters do not expire."
+msgstr ""
+
+#: includes/automation.php:243
+msgid "80% or more of the allowance is used or reserved. New translations pause when the allowance is insufficient. Existing translations remain visible."
+msgstr ""
+
+#: includes/automation.php:244
+msgid "Only new machine translations use the allowance. Each target language counts separately. Viewing saved translations and manual editing do not use characters."
+msgstr ""
+
+#: includes/automation.php:248
+msgid "NettNær subscription and connection"
+msgstr ""
+
+#: includes/automation.php:248
+msgid "NettNær handles translation providers in the background. Only a customer connection token belongs here. Provider API keys stay with NettNær."
+msgstr ""
+
+#: includes/automation.php:251
+msgid "Service address (HTTPS)"
+msgstr ""
+
+#: includes/automation.php:252
+msgid "NettNær connection token"
+msgstr ""
+
+#: includes/automation.php:253
+msgid "Connection token saved. Leave blank to keep it."
+msgstr ""
+
+#: includes/automation.php:253
+msgid "No connection token saved yet."
+msgstr ""
+
+#: includes/automation.php:254
+msgid "Enable translation via NettNær and the providers described in the service privacy policy."
+msgstr ""
+
+#: includes/automation.php:255
+msgid "Save connection"
+msgstr ""
+
+#: includes/automation.php:256
+msgid "When enabled, public page text, page titles, source and target languages, and this site address are sent to NettNær. NettNær forwards text to its configured translation providers. Images, login cookies and complete page HTML are not sent. Automatic translation can include newly published pages and later changes."
+msgstr ""
+
+#: includes/automation.php:257
+msgid "A paid NettNær subscription is required for new machine translations. Disconnecting here stops new requests from this site and removes its saved token; it does not cancel billing or delete local translations. Already submitted server jobs may finish."
+msgstr ""
+
+#: includes/automation.php:258
+msgid "Disconnect NettNær service"
+msgstr ""
+
+#: includes/automation.php:259
+msgid "Check connection and available languages"
+msgstr ""
+
+#: includes/automation.php:264
+msgid "Translate missing texts"
+msgstr ""
+
+#. translators: %1$d: missing text count; %2$d: source character count.
+#: includes/automation.php:266
+#, php-format
+msgid "%1$d missing texts · %2$d source characters"
+msgstr ""
+
+#: includes/automation.php:267
+msgid "Translating"
+msgstr ""
+
+#: includes/automation.php:267
+msgid "Ready for review"
+msgstr ""
+
+#: includes/automation.php:267
+#: includes/automation.php:268
+msgid "Needs attention"
+msgstr ""
+
+#: includes/automation.php:267
+msgid "Cancelled"
+msgstr ""
+
+#: includes/automation.php:270
+msgid "Refresh job status"
+msgstr ""
+
+#: includes/automation.php:271
+msgid "Resume job"
+msgstr ""
+
+#: includes/automation.php:272
+msgid "Stop receiving this job"
+msgstr ""
+
+#: includes/automation.php:275
+msgid "Send these public page texts and the page title through NettNær to generate editable translation drafts under our subscription."
+msgstr ""
+
+#: includes/automation.php:276
+msgid "Translate to selected language"
+msgstr ""
+
+#: includes/automation.php:281
+msgid "I reviewed the translated drafts shown on this page."
+msgstr ""
+
+#: includes/automation.php:281
+msgid "Approve these drafts"
+msgstr ""
+
+#: includes/automation.php:302
+msgid "Finish without reviewing every text"
+msgstr ""
+
+#. translators: %1$d: draft count; %2$s: source page/section title; %3$s: target language.
+#: includes/automation.php:304
+#, php-format
+msgid "%1$d drafts for %2$s → %3$s, across all result pages."
+msgstr ""
+
+#: includes/automation.php:306
+msgid "I trust these translations. Approve and publish all completed drafts for this page and language."
+msgstr ""
+
+#: includes/automation.php:307
+msgid "Approve and publish all drafts"
+msgstr ""
+
+#: includes/automation.php:307
+msgid "Existing approvals stay locked. Missing, changed and newly added texts are excluded."
+msgstr ""
+
+#: includes/automation.php:314
+#: includes/automation.php:318
+#: includes/segments.php:177
+#: includes/segments.php:182
+msgid "Another editor changed this text. Reload before saving."
+msgstr ""
+
+#: includes/automation.php:325
+msgid "Edit the section below and save the changes together. Changes to published texts become public when saved."
+msgstr ""
+
+#: includes/automation.php:326
+#: includes/segments.php:252
+msgid "Translation"
+msgstr ""
+
+#: includes/automation.php:327
+msgid "Save section changes"
+msgstr ""
+
+#: includes/autopilot.php:19
+msgid "The automatic translation owner needs administrator access."
+msgstr ""
+
+#: includes/autopilot.php:35
+#: includes/autopilot.php:36
+msgid "Automatic page scan failed; it will retry."
+msgstr ""
+
+#: includes/autopilot.php:38
+msgid "A translation job needs attention. Other pages will continue."
+msgstr ""
+
+#: includes/autopilot.php:47
+msgid "Automatic translation and publication"
+msgstr ""
+
+#: includes/autopilot.php:47
+msgid "New public pages and changed texts are translated to your selected languages in the background. Manual translations and existing approvals are preserved. Translation usage is billed under your subscription."
+msgstr ""
+
+#: includes/autopilot.php:48
+msgid "Automatically translate public pages"
+msgstr ""
+
+#: includes/autopilot.php:48
+msgid "I trust automatic translations. Publish new machine translations directly."
+msgstr ""
+
+#: includes/autopilot.php:49
+msgid "Save automatic translation settings"
+msgstr ""
+
+#: includes/autopilot.php:58
+msgid "Choose website languages"
+msgstr ""
+
+#: includes/autopilot.php:58
+msgid "Choose the languages visitors can use. Existing translations are kept when a language is removed."
+msgstr ""
+
+#: includes/autopilot.php:60
+msgid "Search languages"
+msgstr ""
+
+#: includes/autopilot.php:60
+msgid "Name or language code"
+msgstr ""
+
+#: includes/autopilot.php:60
+msgid "Show selected only"
+msgstr ""
+
+#: includes/autopilot.php:66
+msgid "No languages match. Try a different name or turn off the selected filter. If the list is empty, check your connection above."
+msgstr ""
+
+#: includes/autopilot.php:67
+msgid "Save selected languages"
+msgstr ""
+
+#: includes/job-attention.php:12
+msgid "The service could not confirm the result. NettNær must check the job before a retry to avoid duplicate processing."
+msgstr ""
+
+#: includes/job-attention.php:13
+msgid "The service result has expired. Open the translation editor and check which texts are still missing."
+msgstr ""
+
+#: includes/job-attention.php:14
+msgid "The result is ready on the service, but has not been saved here. Open the job to continue receiving it."
+msgstr ""
+
+#: includes/job-attention.php:15
+msgid "The service still has this job in its queue. Open the job to continue checking its status."
+msgstr ""
+
+#: includes/job-attention.php:16
+msgid "The service is still processing this job. Open the job to continue checking its status."
+msgstr ""
+
+#: includes/job-attention.php:17
+msgid "The service is waiting before a new attempt. Open the job to continue checking its status."
+msgstr ""
+
+#: includes/job-attention.php:18
+msgid "The connection has changed since this job started. Check the connection before continuing."
+msgstr ""
+
+#: includes/job-attention.php:19
+msgid "Could not retrieve the service status. Check the connection and subscription, then try the status check again."
+msgstr ""
+
+#: includes/job-attention.php:24
+msgid "A text is too long. Split the text or translate it manually."
+msgstr ""
+
+#: includes/job-attention.php:25
+msgid "Permissions, language or connection settings have changed. Check these settings before continuing."
+msgstr ""
+
+#: includes/job-attention.php:26
+msgid "This language pair is not available. Check the source and target language."
+msgstr ""
+
+#: includes/job-attention.php:27
+msgid "The translations could not be saved. Contact NettNær."
+msgstr ""
+
+#: includes/job-attention.php:29
+msgid "Automatic translation is disabled. Enable it if this job should continue."
+msgstr ""
+
+#: includes/job-attention.php:30
+msgid "The exact cause is not recorded locally. Use Check details to retrieve the current service status, or contact NettNær."
+msgstr ""
+
+#: includes/job-attention.php:34
+msgid "Jobs that need attention"
+msgstr ""
+
+#: includes/job-attention.php:35
+#: includes/segments.php:267
+msgid "Page"
+msgstr ""
+
+#: includes/job-attention.php:35
+#: includes/segments.php:230
+msgid "Target language"
+msgstr ""
+
+#: includes/job-attention.php:35
+msgid "Cause and next step"
+msgstr ""
+
+#: includes/job-attention.php:35
+msgid "Actions"
+msgstr ""
+
+#: includes/job-attention.php:40
+msgid "Page no longer available"
+msgstr ""
+
+#: includes/job-attention.php:41
+msgid "Untitled page"
+msgstr ""
+
+#: includes/job-attention.php:44
+msgid "Checked: "
+msgstr ""
+
+#: includes/job-attention.php:46
+#: includes/segments.php:230
+msgid "Open translation"
+msgstr ""
+
+#: includes/job-attention.php:49
+msgid "Check details"
+msgstr ""
+
+#: includes/job-attention.php:50
+msgid "The page is missing or you do not have access."
+msgstr ""
+
+#: includes/job-attention.php:53
+msgid "Check details only retrieves status. It does not start another translation."
+msgstr ""
+
+#: includes/language-order.php:54
+msgid "Language switcher order"
+msgstr ""
+
+#: includes/language-order.php:56
+msgid "Sorting"
+msgstr ""
+
+#: includes/language-order.php:57
+msgid "Alphabetical"
+msgstr ""
+
+#: includes/language-order.php:57
+msgid "Custom"
+msgstr ""
+
+#: includes/language-order.php:57
+msgid "Most used in this browser"
+msgstr ""
+
+#: includes/language-order.php:58
+msgid "The source language is shown first. Pin priority languages at the top. Lower numbers appear first in custom sorting and among pinned languages. Usage sorting requires the visitor to choose device storage. Without that choice, the normal order remains. The choice lasts 30 days and can be withdrawn in the switcher."
+msgstr ""
+
+#: includes/language-order.php:59
+msgid "Language"
+msgstr ""
+
+#: includes/language-order.php:59
+msgid "Order"
+msgstr ""
+
+#: includes/language-order.php:59
+msgid "Pin to top"
+msgstr ""
+
+#. translators: %s: language display name.
+#: includes/language-order.php:64
+#, php-format
+msgid "Order %s"
+msgstr ""
+
+#. translators: %s: language display name.
+#: includes/language-order.php:66
+#, php-format
+msgid "Pin %s to top"
+msgstr ""
+
+#: includes/language-order.php:69
+msgid "Save language order"
+msgstr ""
+
+#: includes/language-order.php:72
+msgid "Access denied"
+msgstr ""
+
+#: includes/language-order.php:84
+msgid "Remember language usage on this device for 30 days (optional). Uncheck to delete."
+msgstr ""
+
+#: includes/onboarding.php:13
+msgid "Approve this connection as an administrator."
+msgstr ""
+
+#: includes/onboarding.php:14
+msgid "Check the connection code and secure service address."
+msgstr ""
+
+#: includes/onboarding.php:21
+#: includes/onboarding.php:25
+msgid "The connection could not be completed. Try the same code again."
+msgstr ""
+
+#: includes/onboarding.php:24
+msgid "The service could not verify this website. Check that it is publicly accessible over HTTPS."
+msgstr ""
+
+#: includes/onboarding.php:24
+msgid "This subscription has reached its website limit."
+msgstr ""
+
+#: includes/onboarding.php:24
+msgid "The subscription is not paid or active."
+msgstr ""
+
+#: includes/onboarding.php:24
+msgid "The code has expired or has already been used. Get a new code from your account."
+msgstr ""
+
+#: includes/onboarding.php:34
+msgid "The website is connected to your subscription. The key has been saved."
+msgstr ""
+
+#: includes/onboarding.php:43
+#: includes/onboarding.php:54
+msgid "Connect subscription"
+msgstr ""
+
+#: includes/onboarding.php:45
+msgid "Open my NettNær account"
+msgstr ""
+
+#: includes/onboarding.php:45
+msgid "Get a connection code from your account and paste it below. Your account opens in a new tab. The key is saved automatically after website verification."
+msgstr ""
+
+#: includes/onboarding.php:46
+msgid "Get a connection code from your NettNær account. The key is saved automatically after website verification."
+msgstr ""
+
+#: includes/onboarding.php:51
+msgid "Service address"
+msgstr ""
+
+#: includes/onboarding.php:52
+msgid "Connection code"
+msgstr ""
+
+#: includes/onboarding.php:53
+msgid "I want to connect this website to my subscription and enable translation through NettNær. Public page text may be sent to the service and its translation providers."
+msgstr ""
+
+#: includes/privacy.php:15
+msgid "Service terms"
+msgstr ""
+
+#: includes/privacy.php:15
+msgid "Service privacy notice"
+msgstr ""
+
+#: includes/privacy.php:15
+msgid "Data processing agreement"
+msgstr ""
+
+#: includes/privacy.php:17
+msgid "A paid subscription is required for new machine translations. Saved translations and manual editing remain available without an active subscription."
+msgstr ""
+
+#: includes/privacy.php:22
+msgid "This website uses NettNær Language. When the website administrator connects and enables the service, selected public text, page titles, source and target languages, request/job identifiers and the website address are sent to NettNær for translation. NettNær uses the translation provider described in its service privacy notice. Publicly displayed names, comments, menus and footer text can be included. Images, complete HTML documents and visitor login cookies are not sent to the translation service by this plugin."
+msgstr ""
+
+#: includes/privacy.php:23
+msgid "Original text, translations, editor user IDs, edit times and job state are stored in this website’s WordPress database. The customer connection token is encrypted and bound to its configured HTTPS service address. Provider keys stay on the service. Existing translations are retained during updates, deactivation and subscription cancellation. Administrators can export translations and explicitly delete unused text copies, job data or all local translation data. Permanent deletion of a page removes its local translation data; trashing a page does not. Completed and cancelled local job records are removed after seven days by scheduled cleanup; paused and unfinished jobs need administrator review. Backups follow this website’s separate retention policy."
+msgstr ""
+
+#: includes/privacy.php:24
+msgid "Optional language-usage memory is off by default. If a visitor chooses it, language counts are stored only in that browser for up to 30 days to sort the language list. The counts are not sent to NettNær. Uncheck the choice or clear site data to delete them; expiry is applied on the next visit. This plugin does not add analytics or language cookies."
+msgstr ""
+
+#: includes/privacy.php:25
+msgid "Contact this website’s owner about text or personal data on this website. Local deletion does not delete service-side records, cancel a subscription or revoke a copied token. Contact NettNær through your account for those actions."
+msgstr ""
+
+#: includes/privacy.php:28
+msgid "NettNær service privacy notice"
+msgstr ""
+
+#: includes/privacy.php:100
+#: nettnaer-language.php:168
+msgid "Access denied."
+msgstr ""
+
+#: includes/privacy.php:101
+msgid "Choose what to delete, acknowledge the consequences and type DELETE."
+msgstr ""
+
+#: includes/privacy.php:102
+#: includes/segments.php:131
+msgid "Translation work is running. Wait a moment and try again."
+msgstr ""
+
+#: includes/privacy.php:105
+msgid "Deletion failed. Try again or contact support."
+msgstr ""
+
+#: includes/privacy.php:109
+#: includes/privacy.php:115
+msgid "Deletion was not completed. The service has been disconnected. Try again or contact support."
+msgstr ""
+
+#: includes/privacy.php:128
+msgid "The selected local data has been deleted."
+msgstr ""
+
+#: includes/privacy.php:134
+msgid "Privacy and local data"
+msgstr ""
+
+#: includes/privacy.php:137
+msgid "Updates and deactivation keep translations. Completed/cancelled job records expire after seven days when WordPress cron runs. Unfinished jobs are retained for safe follow-up. Permanent page deletion removes its translations; moving to trash keeps them."
+msgstr ""
+
+#: includes/privacy.php:138
+msgid "Export translations first if you may need them. Deletion cannot be undone here. Deleting job data or all translation data disconnects this website and disables automatic translation/publication. Reconnecting and translating missing texts later can use paid characters again. Already accepted server jobs can finish. Billing, central service records, backups and visitors’ browser storage are not deleted by this action."
+msgstr ""
+
+#: includes/privacy.php:140
+msgid "Delete"
+msgstr ""
+
+#: includes/privacy.php:140
+msgid "Unused text copies only (keep active translations)"
+msgstr ""
+
+#: includes/privacy.php:140
+msgid "All local job data (keep translations; disconnect)"
+msgstr ""
+
+#: includes/privacy.php:140
+msgid "All local translations and job data (disconnect)"
+msgstr ""
+
+#: includes/privacy.php:141
+msgid "I understand the selected data will be permanently deleted locally."
+msgstr ""
+
+#: includes/privacy.php:141
+msgid "Type DELETE to confirm"
+msgstr ""
+
+#: includes/privacy.php:142
+msgid "Delete selected local data"
+msgstr ""
+
+#: includes/request-data.php:11
+#: includes/request-data.php:19
+#: includes/request-data.php:22
+#: includes/request-data.php:31
+#: includes/request-data.php:35
+msgid "Invalid form data."
+msgstr ""
+
+#: includes/segments.php:134
+msgid "No page texts found. Existing translations were kept."
+msgstr ""
+
+#: includes/segments.php:143
+msgid "Reading page texts could not be completed. Please retry."
+msgstr ""
+
+#: includes/segments.php:157
+msgid "The server could not read its own public page. Check loopback access."
+msgstr ""
+
+#: includes/segments.php:160
+msgid "Could not read a complete public HTML page. Existing translations were kept."
+msgstr ""
+
+#: includes/segments.php:168
+msgid "Unlock this text before editing."
+msgstr ""
+
+#: includes/segments.php:170
+msgid "This source text changed. Read the page texts again."
+msgstr ""
+
+#: includes/segments.php:175
+msgid "Enter translated text before approval."
+msgstr ""
+
+#: includes/segments.php:211
+msgid "Translate text inside the original website. Images, sections, buttons and layout are kept. Untranslated text remains in the original language."
+msgstr ""
+
+#: includes/segments.php:214
+msgid "Saved."
+msgstr ""
+
+#: includes/segments.php:218
+msgid "Advanced settings and export"
+msgstr ""
+
+#: includes/segments.php:218
+msgid "For manual setup and backups. Your saved connection is kept during updates."
+msgstr ""
+
+#: includes/segments.php:219
+msgid "Source language code"
+msgstr ""
+
+#: includes/segments.php:219
+msgid "One language per line: code|Name"
+msgstr ""
+
+#: includes/segments.php:220
+msgid "Save language settings"
+msgstr ""
+
+#: includes/segments.php:221
+msgid "Language switcher position"
+msgstr ""
+
+#: includes/segments.php:222
+msgid "Top of page"
+msgstr ""
+
+#: includes/segments.php:222
+msgid "Below content"
+msgstr ""
+
+#: includes/segments.php:222
+msgid "Shortcode only"
+msgstr ""
+
+#: includes/segments.php:223
+msgid "Save placement"
+msgstr ""
+
+#: includes/segments.php:224
+msgid "Export all translations (JSON)"
+msgstr ""
+
+#: includes/segments.php:227
+msgid "Choose content"
+msgstr ""
+
+#: includes/segments.php:228
+msgid "Page or post"
+msgstr ""
+
+#: includes/segments.php:234
+msgid "Read the current public page, then translate and approve individual texts. New or changed text stays in the original language until reviewed. Automatic translation uses the configured provider only after you start a job."
+msgstr ""
+
+#: includes/segments.php:235
+msgid "The old whole-page translation is retained as legacy data but no longer replaces your website."
+msgstr ""
+
+#: includes/segments.php:236
+msgid "Read page texts"
+msgstr ""
+
+#. translators: %1$d: approved text count; %2$d: total text count.
+#: includes/segments.php:243
+#, php-format
+msgid "%1$d of %2$d texts approved."
+msgstr ""
+
+#: includes/segments.php:244
+msgid "View language version"
+msgstr ""
+
+#: includes/segments.php:253
+msgid "Approve and lock this text"
+msgstr ""
+
+#: includes/segments.php:254
+msgid "Unlock for editing"
+msgstr ""
+
+#: includes/segments.php:254
+msgid "Save translation"
+msgstr ""
+
+#: includes/segments.php:259
+msgid "Use a Shortcode block for a custom switcher position."
+msgstr ""
+
+#: includes/segments.php:264
+msgid "Translation pages"
+msgstr ""
+
+#: includes/segments.php:265
+msgid "Previous"
+msgstr ""
+
+#: includes/segments.php:267
+msgid "Go"
+msgstr ""
+
+#: includes/segments.php:268
+msgid "Next"
+msgstr ""
+
+#: includes/segments.php:287
+msgid "Read page texts to detect sections."
+msgstr ""
+
+#: includes/segments.php:289
+msgid "Section"
+msgstr ""
+
+#: includes/segments.php:289
+msgid "All sections"
+msgstr ""
+
+#: includes/segments.php:291
+msgid "Choose section"
+msgstr ""
+
+#: includes/setup-status.php:60
+msgid "Not connected"
+msgstr ""
+
+#: includes/setup-status.php:61
+msgid "Translation service disabled"
+msgstr ""
+
+#: includes/setup-status.php:62
+msgid "Saved connection – not checked"
+msgstr ""
+
+#: includes/setup-status.php:63
+msgid "Connection needs a new check"
+msgstr ""
+
+#: includes/setup-status.php:64
+msgid "Connection verified"
+msgstr ""
+
+#: includes/setup-status.php:65
+msgid "Connection needs attention"
+msgstr ""
+
+#: includes/setup-status.php:73
+msgid "Your translation overview"
+msgstr ""
+
+#: includes/setup-status.php:73
+msgid "Connect once. Choose languages. Stay in control."
+msgstr ""
+
+#: includes/setup-status.php:74
+msgid "My NettNær account ↗"
+msgstr ""
+
+#: includes/setup-status.php:75
+msgid "Connection"
+msgstr ""
+
+#: includes/setup-status.php:76
+msgid "Last checked: "
+msgstr ""
+
+#: includes/setup-status.php:77
+msgid "Check status"
+msgstr ""
+
+#: includes/setup-status.php:78
+msgid "Set up connection"
+msgstr ""
+
+#: includes/setup-status.php:79
+#: nettnaer-language.php:112
+#: nettnaer-language.php:163
+msgid "Languages"
+msgstr ""
+
+#: includes/setup-status.php:79
+msgid "target languages"
+msgstr ""
+
+#: includes/setup-status.php:79
+msgid "Source language: "
+msgstr ""
+
+#: includes/setup-status.php:79
+msgid "Choose languages"
+msgstr ""
+
+#: includes/setup-status.php:80
+msgid "Automatic translation"
+msgstr ""
+
+#: includes/setup-status.php:80
+msgid "Enabled"
+msgstr ""
+
+#: includes/setup-status.php:80
+msgid "Disabled"
+msgstr ""
+
+#: includes/setup-status.php:80
+msgid "New machine translations publish automatically."
+msgstr ""
+
+#: includes/setup-status.php:80
+msgid "Review drafts before publication."
+msgstr ""
+
+#: includes/setup-status.php:80
+msgid "Change settings"
+msgstr ""
+
+#: includes/setup-status.php:81
+msgid "Translation work"
+msgstr ""
+
+#. translators: In order: queued job count, jobs waiting for allowance, jobs needing attention.
+#: includes/setup-status.php:83
+#, php-format
+msgid "%1$d queued · %2$d waiting for allowance · %3$d need attention"
+msgstr ""
+
+#. translators: %d: saved draft text segment count.
+#: includes/setup-status.php:85
+#, php-format
+msgid "%d saved draft text segments are waiting for review."
+msgstr ""
+
+#: includes/setup-status.php:87
+msgid "Job overview covers the 200 newest jobs."
+msgstr ""
+
+#: includes/setup-status.php:89
+msgid "Subscription usage"
+msgstr ""
+
+#: includes/setup-status.php:92
+msgid "included characters available"
+msgstr ""
+
+#. translators: In order: used characters, reserved characters, total allowance.
+#: includes/setup-status.php:94
+#, php-format
+msgid "%1$s used + %2$s reserved out of %3$s characters."
+msgstr ""
+
+#: includes/setup-status.php:96
+msgid "Purchased extra characters: "
+msgstr ""
+
+#. translators: In order: available extra characters, reserved extra characters.
+#: includes/setup-status.php:98
+#, php-format
+msgid "%1$s available · %2$s being processed. Unused extra characters do not expire."
+msgstr ""
+
+#: includes/setup-status.php:99
+msgid "Buy extra characters"
+msgstr ""
+
+#: includes/setup-status.php:101
+msgid "Period ends: "
+msgstr ""
+
+#: includes/setup-status.php:102
+msgid "At least 80% is used or reserved."
+msgstr ""
+
+#: includes/setup-status.php:103
+msgid "This connection does not use a metered subscription allowance."
+msgstr ""
+
+#: includes/setup-status.php:104
+msgid "Usage is not available here yet. Use Check status to retrieve it. Payment and cancellation details are shown in your NettNær account."
+msgstr ""
+
+#: includes/setup-status.php:105
+msgid "Could not retrieve usage. The saved connection has not been changed."
+msgstr ""
+
+#: includes/setup-status.php:106
+msgid "Get started – four steps"
+msgstr ""
+
+#: includes/setup-status.php:107
+msgid "Create an account and choose a subscription"
+msgstr ""
+
+#: includes/setup-status.php:107
+msgid "Use your NettNær account to manage payment and get a connection code."
+msgstr ""
+
+#: includes/setup-status.php:108
+msgid "Connect this website"
+msgstr ""
+
+#: includes/setup-status.php:108
+msgid "A connection is already saved. You do not need a new code for an ordinary update."
+msgstr ""
+
+#: includes/setup-status.php:108
+msgid "Paste the connection code and confirm the data transfer."
+msgstr ""
+
+#: includes/setup-status.php:109
+msgid "Choose your target languages"
+msgstr ""
+
+#: includes/setup-status.php:109
+msgid "Search using a local name, English name or language code."
+msgstr ""
+
+#: includes/setup-status.php:110
+msgid "Choose translation and publication settings"
+msgstr ""
+
+#: includes/setup-status.php:110
+msgid "Automatic translation and automatic publication are separate choices."
+msgstr ""
+
+#: includes/setup-status.php:119
+msgid "NettNær resources"
+msgstr ""
+
+#: includes/setup-status.php:120
+msgid "About NettNær Language"
+msgstr ""
+
+#: includes/setup-status.php:120
+msgid "Plans and prices"
+msgstr ""
+
+#: includes/setup-status.php:120
+msgid "Help centre"
+msgstr ""
+
+#: includes/setup-status.php:122
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: includes/setup-status.php:124
+msgid "Quick help"
+msgstr ""
+
+#: includes/setup-status.php:129
+msgid "What uses my allowance?"
+msgstr ""
+
+#: includes/setup-status.php:129
+msgid "New machine translations use characters. Translating the same source into three languages counts separately for each language. Viewing saved translations and manual editing do not use characters."
+msgstr ""
+
+#: includes/setup-status.php:130
+msgid "Can I correct the wording?"
+msgstr ""
+
+#: includes/setup-status.php:130
+msgid "Yes. Open a page and target language below. Saved manual corrections are protected from later automatic translations. Check the publication message before saving changes to published text."
+msgstr ""
+
+#: includes/setup-status.php:131
+msgid "Why is a text still in the source language?"
+msgstr ""
+
+#: includes/setup-status.php:131
+msgid "It may be new, changed or awaiting approval. Check the page and language, the automatic publication setting and the job message. Forms and technical content are excluded."
+msgstr ""
+
+#: includes/setup-status.php:132
+msgid "Where do I change my card or cancel?"
+msgstr ""
+
+#: includes/setup-status.php:132
+msgid "Open My NettNær account, then Manage subscription and payment. Disconnecting the WordPress plugin does not cancel the subscription."
+msgstr ""
+
+#: includes/setup-status.php:133
+msgid "Do I need a new code after an update?"
+msgstr ""
+
+#: includes/setup-status.php:133
+msgid "No. A normal update keeps your connection and translations. Use Check status to verify the saved connection."
+msgstr ""
+
+#: includes/setup-status.php:135
+msgid "Help and common questions"
+msgstr ""
+
+#: nettnaer-language.php:132
+msgid "You cannot edit this translation."
+msgstr ""
+
+#: nettnaer-language.php:134
+msgid "Choose a public page and an enabled target language."
+msgstr ""
+
+#: nettnaer-language.php:137
+msgid "The original changed. Reload and review it before saving."
+msgstr ""
+
+#: nettnaer-language.php:140
+msgid "Unlock this translation before editing."
+msgstr ""
+
+#: nettnaer-language.php:144
+msgid "A title and translated content are required for approval."
+msgstr ""
+
+#: nettnaer-language.php:152
+msgid "Another editor locked this translation."
+msgstr ""
+
+#: nettnaer-language.php:154
+msgid "The translation could not be saved."
+msgstr ""
+
+#: nettnaer-language.php:185
+msgid "The source language must be in the language list."
+msgstr ""
+
+#: nettnaer-language.php:195
+msgid "Unknown action."
+msgstr ""
+
+msgid "Dynamic homepage (latest posts)"
+msgstr ""
+
+msgid "Read and approve the fixed homepage texts here. Edit article titles and excerpts in each article’s translation."
+msgstr ""
+
+msgid "%s characters available in total"
+msgstr ""
+
+msgid "Included allowance: %1$s · %2$s used · %3$s reserved · %4$s available."
+msgstr ""
+
+msgid "At least 80% of the included allowance is used or reserved."
+msgstr ""
+
+msgid "Period ends: %s."
+msgstr ""
+
+msgid "80% or more of the included allowance is used or reserved. New translations pause when the allowance is insufficient. Existing translations remain visible."
+msgstr ""
